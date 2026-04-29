@@ -1,0 +1,16 @@
+name: consistency-il
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - swig
+  - numpy
+  - scipy
+  - matplotlib
+  - pandas
+  - pytorch
+  - pybullet=3.25
+  - pip:
+      - gymnasium[classic-control,box2d,mujoco]==1.2.3
+      - panda-gym==3.0.7
